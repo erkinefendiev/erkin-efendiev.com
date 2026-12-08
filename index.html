@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erkin Efendiev · Associate Professor, Barcelona</title>
+<meta name="description" content="Erkin Efendiev, Associate Professor in Barcelona. Entrepreneurship, finance, business law, operations and project management taught through live cases and team challenges.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0E2A24; --ink-2:#3F4A47; --muted:#6B7471; --line:#E3E1DA; --paper:#FFFFFF; --board:#F3F1EA;
+  --teal:#0F6E56; --teal-d:#085041; --teal-l:#E1F5EE;
+  --s-yellow:#FCD98A; --s-yellow-t:#4A2E04; --s-mint:#A8E4CF; --s-mint-t:#04342C;
+  --s-pink:#F6C7D6; --s-pink-t:#4B1528; --s-lilac:#D6D2F8; --s-lilac-t:#26215C; --s-blue:#C3DCF6; --s-blue-t:#042C53;
+  --radius:14px; --max:1140px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.hand{font-family:Caveat,cursive}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
+h1{font-size:clamp(34px,5vw,58px);line-height:1.07;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.15;font-weight:800;letter-spacing:-.015em}
+h3{font-size:19px;line-height:1.3;font-weight:700}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--ink-2);max-width:560px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;padding:13px 22px;border-radius:999px;text-decoration:none;border:2px solid var(--teal);transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--teal);color:#fff}
+.btn-primary:hover{background:var(--teal-d);border-color:var(--teal-d)}
+.btn-ghost{color:var(--teal);background:transparent}
+.btn-ghost:hover{background:var(--teal-l)}
+section{padding:96px 0}
+.sec-head{display:flex;flex-direction:column;gap:12px;margin-bottom:44px;max-width:720px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-weight:800;font-size:18px;text-decoration:none;letter-spacing:-.01em}
+.logo span{color:var(--teal)}
+.nav-links{display:flex;gap:28px;align-items:center;font-size:15px;font-weight:600}
+.nav-links a{text-decoration:none;color:var(--ink-2)}
+.nav-links a:hover{color:var(--teal)}
+.nav-links .btn{padding:9px 18px;font-size:14px;color:#fff}
+@media(max-width:820px){.nav-links a:not(.btn){display:none}}
+
+/* hero */
+.hero{padding:72px 0 88px}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.hero h1 .mark{background:linear-gradient(transparent 62%,var(--s-yellow) 62%);padding:0 4px}
+.hero .lead{margin:22px 0 30px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.schools{margin-top:34px;font-size:14px;color:var(--muted)}
+.schools b{color:var(--ink);font-weight:700}
+.board{position:relative;background:var(--board);border-radius:22px;padding:26px;border:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.board::before{content:"";position:absolute;inset:0;border-radius:22px;background-image:radial-gradient(#d9d6cc 1px,transparent 1px);background-size:22px 22px;opacity:.7;pointer-events:none}
+.photo{position:relative;grid-column:2;grid-row:1 / span 2;border-radius:16px;overflow:hidden;box-shadow:0 18px 40px rgba(14,42,36,.18);transform:rotate(2deg);border:6px solid #fff;aspect-ratio:4/5}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.sticky{position:relative;padding:16px 16px 18px;border-radius:4px;box-shadow:0 10px 22px rgba(14,42,36,.13);font-size:14px;line-height:1.35}
+.sticky .hand{font-size:24px;line-height:1.05;display:block;margin-bottom:6px;font-weight:700}
+.sticky small{font-size:12px;opacity:.8;font-weight:600}
+.st1{grid-column:1;grid-row:1;background:var(--s-yellow);color:var(--s-yellow-t);transform:rotate(-3deg)}
+.st2{grid-column:1;grid-row:2;background:var(--s-mint);color:var(--s-mint-t);transform:rotate(2deg)}
+.st3{grid-column:1;grid-row:3;background:var(--s-pink);color:var(--s-pink-t);transform:rotate(-1.5deg)}
+.st4{grid-column:2;grid-row:3;background:var(--s-lilac);color:var(--s-lilac-t);transform:rotate(3deg)}
+@media(max-width:920px){.hero-grid{grid-template-columns:1fr}}
+@media(max-width:520px){.photo{aspect-ratio:auto;align-self:stretch}.board{padding:16px;gap:12px}.sticky{padding:12px}.sticky .hand{font-size:21px}}
+
+/* stats */
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:34px 0}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.stat b{display:block;font-size:40px;font-weight:800;letter-spacing:-.02em;color:var(--teal)}
+.stat span{font-size:14px;color:var(--muted);font-weight:600}
+@media(max-width:720px){.stats .wrap{grid-template-columns:repeat(2,1fr)}}
+
+/* semester */
+.semester{background:var(--board)}
+.module-tag{display:inline-flex;gap:8px;flex-wrap:wrap}
+.pill{font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink-2)}
+.games{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:18px}
+.game{padding:18px 16px 20px;border-radius:4px;box-shadow:0 6px 16px rgba(14,42,36,.08);transition:transform .2s}
+.game:hover{transform:rotate(0deg) translateY(-3px)!important}
+.game .n{font-size:12px;font-weight:800;letter-spacing:.08em;opacity:.75}
+.game .hand{font-size:27px;line-height:1;display:block;margin:6px 0 8px;font-weight:700}
+.game p{font-size:14px;line-height:1.4}
+.game .topic{display:block;margin-top:10px;font-size:12px;font-weight:700;opacity:.75}
+.c1{background:var(--s-yellow);color:var(--s-yellow-t)}.c2{background:var(--s-mint);color:var(--s-mint-t)}
+.c3{background:var(--s-pink);color:var(--s-pink-t)}.c4{background:var(--s-lilac);color:var(--s-lilac-t)}.c5{background:var(--s-blue);color:var(--s-blue-t)}
+.games .game:nth-child(odd){transform:rotate(-1deg)}.games .game:nth-child(even){transform:rotate(1deg)}
+
+/* rhythm */
+.rhythm{display:grid;grid-template-columns:repeat(120,1fr);height:64px;border-radius:12px;overflow:hidden;margin:10px 0 18px}
+.rhythm div{display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;text-align:center;line-height:1.1;padding:0 4px}
+.rhythm-legend{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.rl{border-top:4px solid;padding-top:12px}
+.rl b{font-size:15px;display:block}
+.rl span{font-size:14px;color:var(--ink-2)}
+.rl em{font-style:normal;font-size:12px;font-weight:800;color:var(--muted);display:block;margin-bottom:2px}
+@media(max-width:820px){.rhythm-legend{grid-template-columns:repeat(2,1fr)}.rhythm div{font-size:0}}
+
+/* courses */
+.courses{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
+.course{border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:12px;background:#fff;transition:border-color .2s,box-shadow .2s}
+.course:hover{border-color:var(--teal);box-shadow:0 10px 30px rgba(15,110,86,.08)}
+.course .meta{display:flex;gap:6px;flex-wrap:wrap}
+.course .meta span{font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--teal-l);color:var(--teal-d)}
+.course p{font-size:15px;color:var(--ink-2)}
+.course ul{list-style:none;font-size:14px;color:var(--ink-2);display:grid;gap:4px}
+.course ul li::before{content:"→ ";color:var(--teal);font-weight:800}
+.course .where{margin-top:auto;font-size:13px;color:var(--muted);font-weight:600;padding-top:8px;border-top:1px dashed var(--line)}
+.exec{margin-top:36px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.exec b{margin-right:6px}
+
+/* boards */
+.boards{background:var(--ink);color:#fff}
+.boards .eyebrow{color:var(--s-mint)}
+.boards .lead{color:#C9D3D0}
+.board-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.board-slot{border:2px dashed #3C5751;border-radius:var(--radius);min-height:240px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;background:#12352E}
+.board-slot .hand{font-size:30px;color:var(--s-yellow)}
+.board-slot p{color:#C9D3D0;font-size:14px}
+.board-slot .todo{font-size:12px;font-weight:800;letter-spacing:.08em;color:#7FA79C}
+@media(max-width:880px){.board-grid{grid-template-columns:1fr}}
+
+/* practice */
+.practice-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.timeline{display:grid;gap:22px}
+.tl{display:grid;grid-template-columns:120px 1fr;gap:16px}
+.tl .when{font-size:13px;font-weight:700;color:var(--muted);padding-top:2px}
+.tl p{font-size:14px;color:var(--ink-2)}
+.edu{display:grid;gap:14px}
+.edu div{padding:16px 18px;border-radius:12px;background:var(--board)}
+.edu b{display:block}
+.edu span{font-size:14px;color:var(--ink-2)}
+.langs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+@media(max-width:880px){.practice-grid{grid-template-columns:1fr}.tl{grid-template-columns:1fr;gap:2px}}
+
+/* invite */
+.invite{background:var(--teal);color:#fff;border-radius:28px;padding:64px 56px;display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.invite .lead{color:#D4EFE6}
+.invite .eyebrow{color:var(--s-yellow)}
+.contact{display:grid;gap:12px}
+.contact a{display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:16px 20px;border-radius:14px;text-decoration:none;font-weight:700;transition:background .15s}
+.contact a:hover{background:rgba(255,255,255,.18)}
+.contact small{font-weight:500;opacity:.8}
+@media(max-width:880px){.invite{grid-template-columns:1fr;padding:40px 26px}}
+footer{padding:40px 0;font-size:13px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Erkin <span>Efendiev</span></a>
+    <div class="nav-links">
+      <a href="#semester">A semester</a>
+      <a href="#session">A session</a>
+      <a href="#courses">Courses</a>
+      <a href="#practice">Practice</a>
+      <a class="btn btn-primary" href="#invite">Invite me</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Associate Professor · Barcelona</div>
+      <h1 style="margin-top:14px">My students don't watch slides. They <span class="mark">work on the board.</span></h1>
+      <p class="lead">Entrepreneurship, finance, business law, operations and project management. Every session is a live case with a real decision, a team challenge and a debrief. Bachelor, master and executive. In English, online and on-site.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#invite">Invite me to teach</a>
+        <a class="btn btn-ghost" href="#semester">See a semester</a>
+      </div>
+      <p class="schools">Teaching at <b>NEURO Business School</b> and <b>GBSB Global Business School</b></p>
+    </div>
+    <div class="board" aria-label="A teaching board with session cards">
+      <div class="photo"><img src="img/erkin.jpg" alt="Erkin Efendiev" width="640" height="954"></div>
+      <div class="sticky st1"><span class="hand">Moonshot Pitch Arena</span>Turn a wild idea into a project someone can approve<br><small>Class 07 · Project leadership</small></div>
+      <div class="sticky st2"><span class="hand">The Crisis Room</span>Make a plan before the surprise arrives<br><small>Class 13 · Risk management</small></div>
+      <div class="sticky st3"><span class="hand">Dependency Dominoes</span>Find what must happen before what<br><small>Class 11 · Scheduling</small></div>
+      <div class="sticky st4"><span class="hand">The Impossible Client</span>Turn vague wishes into testable promises<br><small>Class 10 · Requirements</small></div>
+    </div>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><b>14+</b><span>years running businesses</span></div>
+    <div class="stat"><b>€10M</b><span>real estate portfolio managed</span></div>
+    <div class="stat"><b>3</b><span>companies founded</span></div>
+    <div class="stat"><b>5</b><span>languages spoken</span></div>
+  </div>
+</div>
+
+<section class="semester" id="semester">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">A semester, not a slide deck</div>
+      <h2>Fifteen sessions, fifteen challenges</h2>
+      <p class="lead">Project Management and Organisational Behaviour for master students. One running case, a lunar real estate venture, and a new team challenge every week. Students leave each session with something they built, tested and defended.</p>
+      <div class="module-tag"><span class="pill">MIM104</span><span class="pill">Master</span><span class="pill">GBSB Global Business School</span><span class="pill">120 min · 15–20 students</span></div>
+    </div>
+    <div class="games">
+      <div class="game c1"><span class="n">CLASS 01</span><span class="hand">Opening Night</span><p>Everybody did their job. So why did the guest get lost?</p><span class="topic">Organisations and changing environments</span></div>
+      <div class="game c2"><span class="n">CLASS 03</span><span class="hand">The Blind Blueprint</span><p>Clear communication becomes visible</p><span class="topic">Groups and teams</span></div>
+      <div class="game c3"><span class="n">CLASS 04</span><span class="hand">The Motivation Clinic</span><p>Fix the working conditions before you blame the person</p><span class="topic">Motivation and team development</span></div>
+      <div class="game c4"><span class="n">CLASS 05</span><span class="hand">The Hidden Information Decision</span><p>The best information may belong to the quietest person</p><span class="topic">Diversity and inclusion</span></div>
+      <div class="game c5"><span class="n">CLASS 06</span><span class="hand">The Leadership Switch</span><p>Same task, different leadership moves</p><span class="topic">Leadership and safe teams</span></div>
+      <div class="game c1"><span class="n">CLASS 07</span><span class="hand">Moonshot Pitch Arena</span><p>Turn a wild idea into a project someone can approve</p><span class="topic">Projects and project leadership</span></div>
+      <div class="game c2"><span class="n">CLASS 08</span><span class="hand">The Prototype Duel</span><p>Choose a delivery approach for the uncertainty you face</p><span class="topic">Initiation and project approaches</span></div>
+      <div class="game c3"><span class="n">CLASS 09</span><span class="hand">The Lunar Stakeholder Summit</span><p>Find the concern behind the demand</p><span class="topic">Stakeholders and coordination</span></div>
+      <div class="game c4"><span class="n">CLASS 10</span><span class="hand">The Impossible Client</span><p>Turn vague wishes into testable promises</p><span class="topic">Feasibility and requirements</span></div>
+      <div class="game c5"><span class="n">CLASS 11</span><span class="hand">Dependency Dominoes</span><p>Find what must happen before what</p><span class="topic">Scheduling and agile planning</span></div>
+      <div class="game c1"><span class="n">CLASS 12</span><span class="hand">Mission Control X-Ray</span><p>Busy and cheap can still mean behind</p><span class="topic">Benefits and resources</span></div>
+      <div class="game c2"><span class="n">CLASS 13</span><span class="hand">The Crisis Room</span><p>Make a plan before the surprise arrives</p><span class="topic">Risk management</span></div>
+      <div class="game c3"><span class="n">CLASS 14</span><span class="hand">The Welcome Pass Factory</span><p>Count accepted work, not busy hands</p><span class="topic">Quality and continuous improvement</span></div>
+      <div class="game c4"><span class="n">CLASS 15</span><span class="hand">The Lunar Launch Expo</span><p>The project works when somebody else can use it</p><span class="topic">Handover and project learning</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="session">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Inside one session</div>
+      <h2>120 minutes, two challenges, zero passive listening</h2>
+      <p class="lead">Theory comes in short blocks with pair prompts. Most of the time teams solve, test and improve. Every session ends with a debrief and an individual exit ticket, so I know what landed.</p>
+    </div>
+    <div class="rhythm" role="img" aria-label="Session timeline: hook 5 min, teaching 25 min, first challenge 30 min, break 10 min, second challenge 30 min, debrief 12 min, link to assessment 4 min, exit ticket 4 min">
+      <div style="grid-column:span 5;background:var(--s-yellow);color:var(--s-yellow-t)"></div>
+      <div style="grid-column:span 25;background:var(--s-blue);color:var(--s-blue-t)">Teach</div>
+      <div style="grid-column:span 30;background:var(--s-mint);color:var(--s-mint-t)">Challenge 1</div>
+      <div style="grid-column:span 10;background:var(--line);color:var(--ink-2)">Break</div>
+      <div style="grid-column:span 30;background:var(--s-mint);color:var(--s-mint-t)">Challenge 2</div>
+      <div style="grid-column:span 12;background:var(--s-pink);color:var(--s-pink-t)">Debrief</div>
+      <div style="grid-column:span 8;background:var(--s-lilac);color:var(--s-lilac-t)"></div>
+    </div>
+    <div class="rhythm-legend">
+      <div class="rl" style="border-color:var(--s-yellow)"><em>00–05</em><b>Hook</b><span>Recall and a first opinion before any theory</span></div>
+      <div class="rl" style="border-color:var(--s-blue)"><em>05–30</em><b>Teach</b><span>Short blocks, each checked with a pair prompt</span></div>
+      <div class="rl" style="border-color:var(--s-mint)"><em>30–100</em><b>Two team challenges</b><span>Apply, then transfer, test and improve</span></div>
+      <div class="rl" style="border-color:var(--s-pink)"><em>100–120</em><b>Debrief and exit ticket</b><span>What we saw, why, how it links to the assignment</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="courses" style="padding-top:24px">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Courses</div>
+      <h2>What I teach</h2>
+      <p class="lead">Each course can run as a full module, an intensive or a guest lecture. Syllabus and sample session available on request.</p>
+    </div>
+    <div class="courses">
+      <article class="course">
+        <div class="meta"><span>Master</span><span>Online + on-site</span></div>
+        <h3>Project Management and Organisational Behaviour</h3>
+        <p>Teams, leadership and the full project life cycle through one running case.</p>
+        <ul><li>Stakeholders, requirements, scheduling</li><li>Risk, quality, handover</li><li>Viva and team report assessment</li></ul>
+        <div class="where">GBSB Global Business School</div>
+      </article>
+      <article class="course">
+        <div class="meta"><span>Bachelor</span><span>Master</span></div>
+        <h3>Business Law and Taxation</h3>
+        <p>The legal architecture every manager works inside, taught through contracts and real disputes.</p>
+        <ul><li>Sources of law and legal systems</li><li>Fundamental legal concepts</li><li>Contract law</li></ul>
+        <div class="where">NEURO Business School</div>
+      </article>
+      <article class="course">
+        <div class="meta"><span>Bachelor</span><span>Master</span></div>
+        <h3>Entrepreneurship</h3>
+        <p>From idea to a business someone will fund. Taught by a founder of three companies.</p>
+        <ul><li>Opportunity and validation</li><li>Business model and plan</li><li>Pitch and investor questions</li></ul>
+        <div class="where">NEURO Business School</div>
+      </article>
+      <article class="course">
+        <div class="meta"><span>Bachelor</span><span>Master</span></div>
+        <h3>Finance</h3>
+        <p>Corporate finance with numbers from real deals, not textbook companies.</p>
+        <ul><li>Corporate finance</li><li>Financial accounting</li><li>Real estate finance</li></ul>
+        <div class="where">NEURO Business School</div>
+      </article>
+      <article class="course">
+        <div class="meta"><span>Master</span><span>Online + on-site</span></div>
+        <h3>Asset Management</h3>
+        <p>How a family office runs a real estate portfolio: yield, capex, operations and audit.</p>
+        <ul><li>Portfolio strategy and P&amp;L</li><li>Renovation and repositioning</li><li>Reporting to owners</li></ul>
+        <div class="where">GBSB Global Business School</div>
+      </article>
+      <article class="course">
+        <div class="meta"><span>Master</span><span>Online + on-site</span></div>
+        <h3>Operations Management</h3>
+        <p>Processes, capacity and quality, with cases from hospitality and services I ran myself.</p>
+        <ul><li>Process design and bottlenecks</li><li>Service operations</li><li>Continuous improvement</li></ul>
+        <div class="where">GBSB Global Business School</div>
+      </article>
+    </div>
+    <div class="exec"><b>Executive MBA offer</b>
+      <span class="pill">Entrepreneurship</span><span class="pill">Operations Management</span><span class="pill">Corporate Finance</span><span class="pill">Financial Accounting</span><span class="pill">Real Estate Finance and Asset Management</span><span class="pill">Business Law and Contracts</span><span class="pill">Family Office and SME Management</span>
+    </div>
+  </div>
+</section>
+
+<!-- Live boards: hidden until Erkin sends 2-3 public board links
+<section class="boards" id="boards">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Live boards</div>
+      <h2>Open the boards my students work on</h2>
+      <p class="lead">Every challenge happens on a shared board. Students post, vote, map and defend. Open one and click around.</p>
+    </div>
+    <div class="board-grid">
+      <div class="board-slot"><span class="todo">DRAFT · BOARD LINK NEEDED</span><span class="hand">Board 1</span><p>Embed of a real board goes here</p></div>
+      <div class="board-slot"><span class="todo">DRAFT · BOARD LINK NEEDED</span><span class="hand">Board 2</span><p>Embed of a real board goes here</p></div>
+      <div class="board-slot"><span class="todo">DRAFT · BOARD LINK NEEDED</span><span class="hand">Board 3</span><p>Embed of a real board goes here</p></div>
+    </div>
+  </div>
+</section>
+-->
+
+<section id="practice">
+  <div class="wrap practice-grid">
+    <div>
+      <div class="sec-head" style="margin-bottom:30px">
+        <div class="eyebrow">Practice</div>
+        <h2>The cases come from my own desk</h2>
+      </div>
+      <div class="timeline">
+        <div class="tl"><span class="when">2026 – now</span><div><h3>Founder, Aula Magna</h3><p>EdTech platform that runs a university from one window. Live with schools in Europe and Azerbaijan.</p></div></div>
+        <div class="tl"><span class="when">2019 – 2025</span><div><h3>Director of Operations, family office</h3><p>€10M portfolio of 20+ properties with full P&amp;L. A 12-room boutique hotel delivered shell to turnkey in 6.5 months. Team of 8, Big Four audit.</p></div></div>
+        <div class="tl"><span class="when">2022 – now</span><div><h3>Founder, Mesa Verde Properties and LiMPi</h3><p>A boutique real estate agency and a cleaning company serving ICE Barcelona two years running.</p></div></div>
+        <div class="tl"><span class="when">2012 – 2014</span><div><h3>Legal Consultant, GRATA International</h3><p>Contracts, legal risk and company registration for international clients.</p></div></div>
+      </div>
+    </div>
+    <div>
+      <div class="sec-head" style="margin-bottom:30px">
+        <div class="eyebrow">Education</div>
+        <h2>Law, finance, business</h2>
+      </div>
+      <div class="edu">
+        <div><b>MBA, Banking and Finance</b><span>EU Business School, Barcelona</span></div>
+        <div><b>LL.M, International Economic Law</b><span>University of Warwick, UK</span></div>
+        <div><b>LL.B, International Law</b><span>Baku State University</span></div>
+        <div><b>Executive education</b><span>Financial Accounting, Harvard Business School Online · Finance of Real Estate, London School of Economics</span></div>
+      </div>
+      <div class="langs"><span class="pill">English</span><span class="pill">Spanish</span><span class="pill">Russian</span><span class="pill">Azerbaijani</span><span class="pill">Turkish</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="invite" style="padding-top:24px">
+  <div class="wrap">
+    <div class="invite">
+      <div>
+        <div class="eyebrow">Invite me</div>
+        <h2 style="margin:12px 0 16px">Need a professor for your next intake?</h2>
+        <p class="lead">Full modules, intensives, guest lectures and executive workshops. Online or in Barcelona.</p>
+      </div>
+      <div class="contact">
+        <a href="mailto:erkin.efendiev@gmail.com">Email <small>erkin.efendiev@gmail.com</small></a>
+        <a href="https://www.linkedin.com/in/erkin-efendiev" target="_blank" rel="noopener">LinkedIn <small>erkin-efendiev</small></a>
+        <a href="https://wa.me/34695157030" target="_blank" rel="noopener">WhatsApp <small>+34 695 15 70 30</small></a>
+        <a href="Erkin_Efendiev_CV.pdf" download>Download CV <small>PDF</small></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>© 2026 Erkin Efendiev · Barcelona</span><span>Associate Professor · Entrepreneurship, Finance, Law and Operations</span></div>
+</footer>
+
+</body>
+</html>
